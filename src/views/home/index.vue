@@ -9,7 +9,7 @@
 export default {
     data() {
         return {
-            name: '测试',
+            name: '测试666666',
             arr: [undefined, 2, 3, undefined, 2]
         }
     },
